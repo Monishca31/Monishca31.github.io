@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Monishca Umasankar – Mechanical Engineering Student</title>
+<meta name="claude:search" content="Personal portfolio of a first-year mechanical engineering student. Shows an introduction, a biomass project, education, a dated list of certificates and training, and skills. Clean typographic layout in light and dark modes. Similar to a student resume site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF1F4; --ink:#14202B; --muted:#56667A; --line:#CBD3DC; --accent:#2B4EFF; --accent-ink:#fff;
+  --head:"Bricolage Grotesque",system-ui,sans-serif; --body:"Source Serif 4",Georgia,serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0F161D;--ink:#E6EDF3;--muted:#93A3B5;--line:#26323E;--accent:#8CA5FF;--accent-ink:#0F161D;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0F161D;--ink:#E6EDF3;--muted:#93A3B5;--line:#26323E;--accent:#8CA5FF;--accent-ink:#0F161D;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.65 var(--body)}
+main{max-width:46rem;margin:0 auto;padding:0 1.25rem 4rem}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.05}
+nav{display:flex;gap:1.25rem;padding:1.25rem 0;font-family:var(--head);font-weight:600;font-size:1rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink)}
+.hero{padding:4.5rem 0 3.5rem}
+h1{font-size:clamp(3rem,13vw,6.5rem);font-weight:800;letter-spacing:-.035em}
+.hero p{max-width:34rem;margin:1.75rem 0 0;font-size:1.3rem}
+.now{margin-top:1.5rem;color:var(--muted);font-size:1rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem;font-family:var(--head);font-weight:600}
+.btn{padding:.75rem 1.25rem;border-radius:.4rem;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.9rem;font-weight:800;letter-spacing:-.02em;margin-bottom:1.5rem}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:.15rem 1rem;padding:1.1rem 0}
+summary::-webkit-details-marker{display:none}
+summary h3{font-size:1.4rem;font-weight:600;letter-spacing:-.01em}
+summary .yr{font-family:var(--head);color:var(--muted);font-weight:600}
+summary .stack{grid-column:1/-1;color:var(--muted);font-size:1rem}
+summary:hover h3{color:var(--accent)}
+details[open] summary h3{color:var(--accent)}
+.more{padding:0 0 1.4rem;max-width:36rem}
+.more p{margin:0 0 .75rem}
+.job{display:grid;grid-template-columns:8.5rem 1fr;gap:.25rem 1.25rem;padding:0 0 1.75rem}
+.job time{font-family:var(--head);font-weight:600;color:var(--muted);padding-top:.15rem}
+.job h3{font-size:1.25rem;font-weight:600}
+.job p{margin:.25rem 0 0}
+.skills p{margin:0 0 1rem}
+.skills b{font-family:var(--head);font-weight:600}
+footer{color:var(--muted);font-size:1rem;padding-top:2rem}
+@media (max-width:30rem){.job{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Sections"><a href="#work">Projects</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+  <h1>Monishca Umasankar</h1>
+  <p>I’m a first-year mechanical engineering student. I’m building my technical skills, working on projects, and taking part in student innovation activities and hackathons.</p>
+  <div class="now">Studying Mechanical Engineering at KPR Institute of Engineering and Technology.</div>
+  <div class="btns"><a class="btn primary" href="#certificates">See my certificates</a><a class="btn" href="#contact">Get in touch</a></div>
+</header>
+
+<section id="work">
+  <h2>Projects</h2>
+  <details open>
+    <summary><h3>LEAF2LIFE – Waste to Wealth</h3><span class="yr">2026</span><span class="stack">Sustainable materials, waste management, mechanical design</span></summary>
+    <div class="more"><p>I developed an eco-friendly packaging material and biomass briquettes from waste leaves. The project turns agricultural waste into useful, sustainable products. I presented it at the Project Expo at KPR Institute of Engineering and Technology on 8 September 2026.</p></div>
+  </details>
+  <details>
+    <summary><h3>FulfillIQ</h3><span class="yr">2026</span><span class="stack">HTML, CSS, JavaScript, AI-based concepts</span></summary>
+    <div class="more"><p>A web-based business assistant with an AI-agent readiness assessment, business performance calculations, and an executive dashboard.</p></div>
+  </details>
+  <details>
+    <summary><h3>Smart Detection System for Railway Security</h3><span class="yr">2026</span><span class="stack">ESP32, MQ-2 and MQ-135 gas sensors</span></summary>
+    <div class="more"><p>A sensor-based proof of concept for identifying potentially hazardous environmental conditions in railway environments.</p></div>
+  </details>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="job"><time>2026 – now</time><div><h3>Mechanical Engineering, first year</h3><p>KPR Institute of Engineering and Technology. Completed the first-year orientation programme, including a rural outreach project with the NSS Cell.</p></div></div>
+</section>
+
+<section id="certificates">
+  <h2>Certificates</h2>
+  <div class="job"><time>Nov 2026</time><div><h3>Introduction to Cybersecurity</h3><p>Cisco Networking Academy</p></div></div>
+  <div class="job"><time>Nov 2026</time><div><h3>Simulink Onramp</h3><p>MathWorks, a 2-hour self-paced course completed at 100%</p></div></div>
+  <div class="job"><time>Oct 2026</time><div><h3>Hands-Only CPR</h3><p>American Heart Association</p></div></div>
+  <div class="job"><time>Sep 2026</time><div><h3>MATLAB Onramp</h3><p>MathWorks, a self-paced course completed at 100%</p></div></div>
+  <div class="job"><time>Jul – Aug 2026</time><div><h3>AutoCAD Professional Training</h3><p>Cubik CADD, Coimbatore. Certificate issued 1 September 2026.</p></div></div>
+  <div class="job"><time>Aug – Sep 2026</time><div><h3>Rural Outreach and Community Empowerment</h3><p>NSS Cell, KPR Institute of Engineering and Technology</p></div></div>
+</section>
+
+<section id="skills" class="skills">
+  <h2>Skills</h2>
+  <p><b>Programming.</b> C, Python (beginner)</p>
+  <p><b>Design.</b> AutoCAD</p>
+  <p><b>Web.</b> HTML, CSS</p>
+  <p><b>Technical tools.</b> MATLAB, Simulink</p>
+  <p><b>Other.</b> Problem solving, teamwork, creative thinking, communication</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>I’m open to student projects, internships, and hackathon teams.</p>
+  <p><a href="mailto:monishca31@gmail.com">monishca31@gmail.com</a><br><a href="https://github.com/Monishca31">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/monishca-umasankar-3b1999426">LinkedIn</a></p>
+</section>
+
+<footer>© 2026 Monishca Umasankar</footer>
+</main>
+</body>
+</html>
